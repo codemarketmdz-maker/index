@@ -1,0 +1,22 @@
+CODEMARKET APPS
+
+PUBLICAR
+1. Firebase Console (proyecto codematket) > Firestore > Rules: pegar firestore.rules y Publicar. Sin este paso no se guarda el catálogo ni se cuentan las apps nuevas.
+2. Authentication: Correo/Contraseña habilitado, con el usuario administrador de siempre.
+3. Subir TODO el contenido de esta carpeta a GitHub Pages (si un APK supera 25 MB, usar GitHub Desktop).
+4. Entrar a admin.html, revisar y tocar "Guardar cambios".
+
+AGREGAR UNA APLICACIÓN
+1. admin.html > Agregar aplicación > identificador en minúsculas y números (ej: miapp).
+2. Completar datos, categoría, plataformas, etiquetas y licencia. Guardar cambios.
+3. Subir a GitHub:
+   Logo:     img/miapp.png
+   APK:      apk/miapp.apk
+   Capturas: capturas/miapp/01.jpg ... 08.jpg
+4. Enlace web: campo "Enlace web" (https://...) y marcar plataforma Web.
+
+El panel NO sube archivos: se suben a GitHub. También se puede poner un enlace https en logo, APK o capturas.
+Novedades y destacadas se configuran en cada app. La fecha de publicación y finalización usan la fecha del dispositivo del visitante.
+Si catalogo.js se edita después de haber guardado en el panel, manda lo guardado en el panel.
+Para probar en la PC hace falta un servidor local (python -m http.server); abrir el archivo con doble clic no funciona.
+Antes de subir, borrar del repositorio todos los archivos de la página anterior.
