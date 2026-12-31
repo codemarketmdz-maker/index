@@ -1,6 +1,33 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CodeMarket Apps · Descargas</title><meta name="description" content="Apps de CodeMarket, hechas en Mendoza: clima y alertas, deportes, comercios y herramientas."><link rel="icon" href="img/logo-codemarket.png"><meta name="theme-color" content="#02123f"><script>if(location.protocol==='file:')addEventListener('DOMContentLoaded',()=>document.body.insertAdjacentHTML('afterbegin','<p class="aviso">Abriste el archivo desde tu PC: así no funciona. Subilo a GitHub Pages o usá un servidor local (python -m http.server).</p>'))</script><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="estilo.css"></head><body>
-<section class="hero"><img src="img/logo-codemarket.png" alt="CodeMarket Sistemas"><h1>Apps hechas en Mendoza para <b>resolver cosas de verdad</b></h1><p>Elegí la tuya, descargala y empezá hoy.</p></section>
-<header><div class="w"><div class="bar"><img src="img/logo-codemarket.png" alt="CodeMarket"><b>CodeMarket Apps</b><a href="admin.html">Administrador</a><input id="q" type="search" placeholder="Buscar aplicaciones" aria-label="Buscar aplicaciones"></div><div class="chips" id="cats"></div><div class="chips" id="fil"></div></div></header>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CodeMarket Apps · Descargas</title><meta name="description" content="Apps de CodeMarket, hechas en Mendoza: clima y alertas, deportes, comercios y herramientas."><link rel="icon" href="img/logo-codemarket.png"><meta name="theme-color" content="#02123f"><script>if(location.protocol==='file:')addEventListener('DOMContentLoaded',()=>document.body.insertAdjacentHTML('afterbegin','<p class="aviso">Abriste el archivo desde tu PC: así no funciona. Subilo a GitHub Pages o usá un servidor local (python -m http.server).</p>'))</script><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="estilo.css"></head><body class="tienda">
+<header class="app-bar"><div class="w">
+<a class="logo" href="#"><img src="img/logo-codemarket.png" alt="CodeMarket"></a>
+<input id="q" type="search" placeholder="Buscar apps" aria-label="Buscar apps">
+</div><div class="w chips" id="cats"></div></header>
+<section class="hero"><img src="img/logo-codemarket.png" alt="CodeMarket Sistemas"><div><h1>Apps hechas en <b>Mendoza</b></h1><p>Elegí la tuya, descargala y empezá hoy.</p></div></section>
+<div class="w"><a class="como" href="#instalar">📲 <span><b>¿Cómo se instalan?</b><small>Son APK por fuera de Play Store: mirá el paso a paso</small></span> ›</a><div class="chips" id="fil"></div></div>
 <main class="w" id="main"><p>Cargando aplicaciones…</p></main>
-<section class="w" id="contacto"><h2>Contacto</h2><p><a href="https://wa.me/5492615117220">WhatsApp 261 511-7220</a><br><a href="https://instagram.com/codemarket.mdz">Instagram @codemarket.mdz</a><br><a href="mailto:codemarketmdz@gmail.com">codemarketmdz@gmail.com</a></p></section>
-<footer><div class="w"><b>CodeMarket Sistemas</b> · Mendoza, Argentina<br><small>Las apps de clima son una ayuda: no reemplazan los avisos del Servicio Meteorológico Nacional ni de Defensa Civil.</small></div></footer><dialog id="d"></dialog><script type="module" src="tienda.js"></script></body></html>
+<section class="w" id="contacto"><h2>Contacto</h2>
+<a class="dato" href="https://wa.me/5492615117220">💬 WhatsApp 261 511-7220</a>
+<a class="dato" href="https://instagram.com/codemarket.mdz">📷 Instagram @codemarket.mdz</a>
+<a class="dato" href="mailto:codemarketmdz@gmail.com">✉️ codemarketmdz@gmail.com</a>
+<a class="dato" href="admin.html">⚙️ Administrador</a></section>
+<footer><div class="w"><b>CodeMarket Sistemas</b> · Mendoza, Argentina<br><small>Las apps de clima son una ayuda: no reemplazan los avisos del Servicio Meteorológico Nacional ni de Defensa Civil.<br>Las opiniones se publican con el nombre de tu cuenta de Google.</small></div></footer>
+<nav class="abajo"><a href="#" data-ir="arriba">🏠<span>Apps</span></a><a href="#instalar">📲<span>Instalar</span></a><a href="#" data-ir="contacto">💬<span>Contacto</span></a></nav>
+<dialog id="d"></dialog>
+<dialog id="guia"><button class="volver" data-x>← Volver</button>
+<h2>Cómo instalar desde esta página</h2>
+<p>Nuestras apps Android se bajan como archivo <b>APK</b>, por fuera de Play Store. Por eso Android hace algunas preguntas antes de instalar.</p>
+<ol class="pasos">
+<li><b>Descargá.</b> Abrí esta página en <b>Chrome</b> (no dentro de Instagram o WhatsApp) y tocá <b>Descargar APK</b>.</li>
+<li><b>Abrí el archivo</b> desde el aviso de descarga o la carpeta <b>Descargas</b>.</li>
+<li><b>Permití la fuente.</b> Si el teléfono lo pide, tocá <b>Ajustes</b>, activá <b>Permitir de esta fuente</b> y volvé atrás.</li>
+<li><b>Tocá Instalar.</b></li>
+<li><b>Si aparece Play Protect:</b> si ofrece <b>Analizar app</b>, aceptá. Si avisa que no conoce la app o al desarrollador, tocá <b>Más detalles</b> y después <b>Instalar de todas formas</b>.</li>
+</ol>
+<div class="ojo"><b>Importante</b><br>No desactives Play Protect. Instalá solo lo que bajes de esta página. Si Play Protect dice que la app es <b>dañina</b>, no la instales y escribinos.</div>
+<h3>Si no te deja</h3>
+<p><b>Samsung:</b> puede frenarla el <b>Bloqueador automático</b> (Ajustes → Seguridad y privacidad). Si lo apagás para instalar, volvé a encenderlo.</p>
+<p><b>Xiaomi o Huawei:</b> pueden mostrar su propio aviso de seguridad antes de instalar.</p>
+<p><b>iPhone:</b> los APK son solo para Android.</p>
+<a class="btn wa grande" href="https://wa.me/5492615117220?text=Hola%20CodeMarket%2C%20no%20puedo%20instalar%20una%20app." target="_blank" rel="noopener">💬 Pedir ayuda</a></dialog>
+<script type="module" src="tienda.js"></script></body></html>
