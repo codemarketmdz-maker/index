@@ -1,7 +1,7 @@
 CODEMARKET APPS
 
 PUBLICAR
-1. Firebase Console (proyecto codematket) > Firestore > Rules: pegar firestore.rules y Publicar. Sin este paso no se guarda el catálogo ni se cuentan las apps nuevas.
+1. Firebase Console (proyecto proyecto-codematket) > Firestore > Rules: pegar firestore.rules y Publicar. Sin este paso no se guarda el catálogo ni se cuentan las apps nuevas.
 2. Authentication: Correo/Contraseña habilitado, con el usuario administrador de siempre.
 3. Subir TODO el contenido de esta carpeta a GitHub Pages (si un APK supera 25 MB, usar GitHub Desktop).
 4. Entrar a admin.html, revisar y tocar "Guardar cambios".

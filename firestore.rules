@@ -1,7 +1,7 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    function isAdmin() { return request.auth != null && request.auth.uid == 'FCh64PYOIdXT6EQxTE93vdp5Be72'; }
+    function isAdmin() { return request.auth != null && request.auth.uid == 'V2NAqVGOxHfYqjNb2zEcI5CQ6n32'; }
     function ok(k) { return k.matches('^(site_visits|(app_visits|downloads)_[a-z0-9]+)$'); }
     match /catalog/main {
       allow read: if true;
